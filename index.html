@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo: Manmath Deshpande's Aptitude Development Centre</title>
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Segoe UI,Arial,sans-serif;color:#1d2433;background:#f6f7fb}
+.demo{background:#fff3cd;color:#664d03;text-align:center;font-size:13px;padding:7px 10px}
+.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:14px 5vw;background:#fff;border-bottom:1px solid #e5e8f0}
+.logo{font-weight:700;color:#14325c}.top a{color:#14325c;text-decoration:none;margin-left:20px;font-size:15px}
+.call{background:#14325c;color:#fff!important;padding:8px 16px;border-radius:20px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;padding:48px 5vw;background:linear-gradient(135deg,#14325c,#1f5aa6);color:#fff}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.2}.sub{margin:14px 0 22px;font-size:17px;opacity:.92}
+.cta{display:inline-block;background:#ffb703;color:#222;font-weight:700;padding:15px 26px;border-radius:8px;font-size:18px;text-decoration:none}
+.badges{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}.badges span{background:rgba(255,255,255,.15);padding:6px 12px;border-radius:14px;font-size:14px}
+.form{background:#fff;color:#1d2433;border-radius:12px;padding:24px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.form h3{margin-bottom:4px}.form p{font-size:13px;color:#5a6477;margin-bottom:14px}
+.form input,.form select{width:100%;padding:11px;border:1px solid #cfd5e2;border-radius:6px;margin-bottom:10px;font-size:15px}
+.form button{width:100%;background:#25d366;color:#fff;border:0;padding:13px;border-radius:6px;font-size:16px;font-weight:700;cursor:pointer}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:36px 5vw}
+.card{background:#fff;border-radius:12px;padding:22px;border:1px solid #e5e8f0}
+.card h3{color:#14325c;margin-bottom:12px}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{padding:9px 6px;border-bottom:1px solid #eef0f5;text-align:left}th{color:#5a6477;font-size:13px}
+iframe{width:100%;height:200px;border:0;border-radius:8px;margin:10px 0}
+.btns{display:flex;gap:10px}.btns a{flex:1;text-align:center;padding:11px;border-radius:6px;text-decoration:none;font-weight:600;font-size:15px}
+.b1{background:#14325c;color:#fff}.b2{background:#fff;border:1px solid #14325c;color:#14325c}
+.note{text-align:center;font-size:12px;color:#8a93a6;padding:0 10px 18px}
+@media(max-width:760px){.hero,.info{grid-template-columns:1fr;padding:28px 5vw}}
+</style></head><body>
+<div class="demo">DEMO PAGE: a design preview, not the official website. Fees and batch dates are placeholders.</div>
+<div class="top"><div class="logo">Manmath Deshpande's Aptitude Development Centre</div><div><a href="#fees">Fees</a><a href="#find">Find us</a><a class="call" href="tel:+919819357247">Call now</a></div></div>
+<div class="hero"><div>
+<h1>Crack CAT, MBA-CET, Banks and Campus Placements with Dr. Manmath Deshpande</h1>
+<p class="sub">Maths, DI-LR, English, GD and PI, all taught by one expert. Batches are always on. Join anytime.</p>
+<a class="cta" href="#form">Book free demo class</a>
+<div class="badges"><span>CAT 99.81 %ile</span><span>XAT 99.72 %ile</span><span>MBA-CET 99.86 %ile</span><span>Since 2015</span></div></div>
+<form class="form" id="form"><h3>Enquire on WhatsApp</h3><p>Your details go straight to Sir's WhatsApp.</p>
+<input id="n" placeholder="Your name" required><input id="m" type="tel" placeholder="Mobile number" required>
+<select id="e"><option>CAT</option><option>MBA-CET</option><option>Banks / SSC</option><option>CRT / Campus placement</option></select>
+<button type="submit">Send on WhatsApp</button></form></div>
+<div class="info"><div class="card" id="fees"><h3>Fees and batches</h3>
+<table><tr><th>Course</th><th>Batch</th><th>Fees</th></tr>
+<tr><td>MBA-CET / CAT</td><td>Morning 8-10 AM</td><td>Rs ____</td></tr>
+<tr><td>Banks / SSC</td><td>Evening 6:30-8:30 PM</td><td>Rs ____</td></tr>
+<tr><td>CRT / Campus</td><td>Morning or Evening</td><td>Rs ____</td></tr></table>
+<p style="font-size:13px;color:#5a6477;margin-top:10px">Next batch starts: ____ (batches are always on, join anytime)</p></div>
+<div class="card" id="find"><h3>Find us</h3><div>Gandhe's Commerce Classes, 88, East High Court Road, Near Lendra Park, Ramdaspeth, Nagpur</div>
+<iframe loading="lazy" title="Map" src="https://maps.google.com/maps?q=Ramdaspeth+Nagpur+Lendra+Park&output=embed"></iframe>
+<div class="btns"><a class="b1" href="tel:+919819357247">Tap to call</a><a class="b2" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Lendra+Park+Ramdaspeth+Nagpur">Open in Maps</a></div></div></div>
+<div class="note">Demo made by Prashant Hukare as a free design preview.</div>
+<script>
+// Set the institute WhatsApp number (country code + number, digits only) before going live.
+var WA_NUMBER="919819357247";
+document.getElementById("form").addEventListener("submit",function(ev){ev.preventDefault();
+var t="Hello Sir, I want a free demo class.\nName: "+n.value+"\nMobile: "+m.value+"\nExam: "+e.value;
+window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(t),"_blank");});
+</script></body></html>
